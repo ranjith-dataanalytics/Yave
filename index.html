@@ -1,137 +1,150 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BET Maths Masterclass</title>
-
-<style>
-:root{
-  --bg:#080c10; --gold:#f2bd42; --text:#c7cbd0;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{
-  font-family:Arial,Helvetica,sans-serif;
-  background:#080c10;color:#f4f4f4;
-}
-nav{
-  min-height:90px;display:flex;align-items:center;justify-content:space-between;
-  padding:0 5%;border-bottom:1px solid #1c252c;background:#060a0e;
-}
-.logo{display:flex;align-items:center;gap:10px}
-.logo-icon{font-size:38px}
-.logo-text h1{color:var(--gold);font-size:30px}
-.logo-text p{font-size:12px;font-weight:bold;color:#ddd}
-.menu{display:flex;gap:35px;list-style:none}
-.menu a{color:#ddd;text-decoration:none;font-size:17px;font-weight:bold;padding-bottom:12px}
-.menu a:hover,.menu a.active{color:var(--gold);border-bottom:2px solid var(--gold)}
-.login-btn{
-  color:var(--gold);border:1px solid #bd8420;text-decoration:none;
-  padding:14px 22px;border-radius:9px;font-weight:bold;
-}
-
-.hero{
-  min-height:540px;display:grid;grid-template-columns:1.05fr .95fr;
-  align-items:center;gap:30px;padding:50px 5%;
-  background:radial-gradient(circle at 75% 25%,rgba(180,125,20,.10),transparent 28%);
-}
-.hero-left h2{font-size:52px;line-height:1.18;margin-bottom:10px}
-.hero-left h2 span{color:var(--gold)}
-.tagline{font-size:30px;font-weight:bold;color:#ddd;margin-bottom:18px}
-.hero-description{font-size:19px;line-height:1.6;color:var(--text);max-width:650px;margin-bottom:28px}
-.features{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:28px}
-.feature{
-  min-height:82px;padding:14px;display:flex;align-items:center;gap:10px;
-  background:linear-gradient(145deg,#171d22,#10151a);border:1px solid #202a31;border-radius:10px;
-}
-.feature-icon{font-size:28px;color:var(--gold)}
-.feature-text{font-size:15px;line-height:1.35;font-weight:bold;color:#ddd}
-.start-btn{
-  display:inline-block;padding:20px 32px;border-radius:10px;
-  background:linear-gradient(90deg,#d89929,#ffd25a);color:#171717;
-  text-decoration:none;font-size:18px;font-weight:bold;
-}
-.hero-right{
-  min-height:430px;border-radius:18px;
-  background-image:linear-gradient(90deg,rgba(8,12,16,.12),rgba(8,12,16,.02)),url("assets/hero-background.png");
-  background-size:cover;background-position:center;
-  background-repeat:no-repeat;
-}
-.classes{border-top:1px solid #1b242b;padding:30px 5% 65px;text-align:center}
-.section-small{color:var(--gold);font-size:17px;font-weight:bold;letter-spacing:1px;margin-bottom:10px}
-.section-title{font-size:34px;margin-bottom:30px}
-.class-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:25px}
-.class-card{
-  padding:34px 20px 22px;min-height:250px;border-radius:12px;
-  background:linear-gradient(145deg,#151b20,#101519);border:1px solid #2b353d;
-}
-.class-icon{font-size:52px;margin-bottom:16px}
-.class-card h3{font-size:29px;margin-bottom:8px}
-.class-card p{color:#e0b65b;font-size:17px;margin-bottom:22px}
-.explore-btn{
-  display:block;width:75%;margin:auto;padding:12px;border:1px solid #9b7026;
-  border-radius:8px;color:#e6be64;text-decoration:none;font-weight:bold;
-}
-@media(max-width:1000px){
-  .features{grid-template-columns:repeat(2,1fr)}
-  .class-grid{grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:700px){
-  nav{padding:18px;flex-wrap:wrap;gap:15px}
-  .menu{order:3;width:100%;justify-content:space-between;gap:8px}
-  .menu a{font-size:13px}
-  .hero{grid-template-columns:1fr;padding:40px 6%}
-  .hero-left h2{font-size:38px}
-  .hero-right{min-height:300px}
-  .class-grid{grid-template-columns:1fr}
-  .section-title{font-size:26px}
-}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yave — Jewels & Home</title>
+  <meta name="description" content="Yave — a curated collection of antique jewels and furnishings." />
+  <style>
+    :root { --pink:#f8eeee; --rose:#e9d5d7; --ink:#43383a; --muted:#796c6e; --plum:#765a69; --white:#fffaf9; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); background:var(--pink); font-family: Georgia, 'Times New Roman', serif; }
+    a { color:inherit; text-decoration:none; }
+    .announcement { background:#d9bfc3; text-align:center; padding:10px 16px; font:12px/1.2 Arial,sans-serif; letter-spacing:.15em; text-transform:uppercase; }
+    header { background:rgba(255,250,249,.92); position:sticky; top:0; z-index:10; border-bottom:1px solid #eadedf; }
+    .nav { max-width:1280px; margin:auto; padding:22px 5vw; display:flex; align-items:center; justify-content:space-between; gap:28px; }
+    .brand { font-size:34px; letter-spacing:.24em; font-weight:normal; white-space:nowrap; }
+    .brand small { display:block; font:10px Arial,sans-serif; letter-spacing:.32em; text-align:center; margin-top:5px; color:var(--muted); }
+    nav { display:flex; gap:34px; align-items:center; font:12px Arial,sans-serif; letter-spacing:.13em; text-transform:uppercase; }
+    nav a { padding:8px 0; border-bottom:1px solid transparent; transition:.2s; }
+    nav a:hover { border-color:var(--plum); }
+    .menu-toggle { display:none; border:0; background:transparent; font-size:24px; color:var(--ink); }
+    .hero { padding:28px 5vw 48px; }
+    .hero-heading { text-align:center; margin:22px auto 28px; }
+    .hero-heading h1 { font-size:clamp(36px,5vw,66px); font-weight:normal; letter-spacing:.06em; margin:0; }
+    .hero-heading p { font:12px Arial,sans-serif; letter-spacing:.22em; text-transform:uppercase; color:var(--muted); margin:14px 0 0; }
+    .carousel { position:relative; max-width:1380px; margin:auto; overflow:hidden; border-radius:2px; }
+    .slides { display:flex; transition:transform .7s ease; }
+    .slide { flex:0 0 100%; position:relative; min-height:480px; height:min(64vw,650px); background:#eadcdf; }
+    .slide img { width:100%; height:100%; object-fit:cover; display:block; }
+    .slide-caption { position:absolute; bottom:7%; left:7%; color:#fffaf9; text-shadow:0 1px 10px rgba(30,15,15,.25); }
+    .slide-caption h2 { font-weight:normal; font-size:clamp(28px,4vw,54px); margin:0 0 12px; }
+    .slide-caption a { display:inline-block; font:11px Arial,sans-serif; letter-spacing:.18em; text-transform:uppercase; border-bottom:1px solid white; padding-bottom:8px; }
+    .carousel-btn { position:absolute; top:50%; transform:translateY(-50%); border:0; background:rgba(255,250,249,.82); width:44px; height:44px; border-radius:50%; cursor:pointer; font-size:22px; }
+    .prev { left:18px; } .next { right:18px; }
+    .dots { display:flex; justify-content:center; gap:9px; padding:18px 0 0; }
+    .dot { width:7px; height:7px; border-radius:50%; background:#c7aeb4; border:0; padding:0; cursor:pointer; }
+    .dot.active { background:var(--plum); transform:scale(1.25); }
+    .categories { max-width:1280px; margin:0 auto; padding:30px 5vw 80px; display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+    .category { display:block; position:relative; overflow:hidden; background:#eadcdf; min-height:380px; }
+    .category img { width:100%; height:100%; min-height:380px; display:block; object-fit:cover; transition:transform .7s; }
+    .category:hover img { transform:scale(1.035); }
+    .category-label { position:absolute; inset:auto 0 0; padding:25px; background:linear-gradient(transparent,rgba(35,20,25,.48)); color:white; }
+    .category-label h2 { font-size:32px; font-weight:normal; margin:0 0 8px; }
+    .category-label span { font:11px Arial,sans-serif; letter-spacing:.16em; text-transform:uppercase; border-bottom:1px solid white; padding-bottom:5px; }
+    .about { text-align:center; padding:65px 24px; background:#f3e4e5; }
+    .about h2 { font-size:36px; font-weight:normal; margin:0 0 18px; }
+    .about p { max-width:620px; margin:auto; font-size:17px; line-height:1.8; color:var(--muted); }
+    footer { padding:46px 5vw 30px; background:#e5d0d3; text-align:center; }
+    footer h2 { font-size:29px; font-weight:normal; letter-spacing:.08em; margin:0 0 18px; }
+    .contact-links { display:flex; justify-content:center; gap:24px; flex-wrap:wrap; font:12px Arial,sans-serif; letter-spacing:.14em; text-transform:uppercase; }
+    .contact-links a { padding-bottom:5px; border-bottom:1px solid #8d737b; }
+    .copyright { margin-top:34px; font:10px Arial,sans-serif; letter-spacing:.1em; color:#77686c; }
+    @media(max-width:760px) {
+      .nav { padding:16px 5vw; }
+      .brand { font-size:26px; }
+      .menu-toggle { display:block; }
+      nav { display:none; position:absolute; left:0; right:0; top:100%; background:var(--white); flex-direction:column; padding:22px; gap:18px; border-bottom:1px solid #eadedf; }
+      nav.open { display:flex; }
+      .hero { padding:18px 4vw 35px; }
+      .slide { min-height:340px; height:68vw; }
+      .categories { grid-template-columns:1fr; padding:20px 4vw 50px; }
+      .category, .category img { min-height:320px; }
+      .hero-heading p { letter-spacing:.13em; }
+      .carousel-btn { width:36px; height:36px; font-size:18px; }
+    }
+  </style>
 </head>
 <body>
-
-<nav>
-  <div class="logo">
-    <div class="logo-icon">🎓</div>
-    <div class="logo-text"><h1>BET</h1><p>MATHS MASTERCLASS</p></div>
-  </div>
-  <ul class="menu">
-    <li><a class="active" href="#">Home</a></li>
-    <li><a href="#classes">Classes⌄</a></li>
-    <li><a href="#">Tests</a></li>
-    <li><a href="#">About Us</a></li>
-    <li><a href="#">Contact Us</a></li>
-  </ul>
-  <a href="#" class="login-btn">👤 Login / Register</a>
-</nav>
-
-<section class="hero">
-  <div class="hero-left">
-    <h2>WELCOME TO<br><span>BET MATHS MASTERCLASS</span></h2>
-    <p class="tagline">From Basics to Mastery</p>
-    <p class="hero-description">Practice unlimited tests, strengthen your concepts, analyze your performance and achieve excellence in Mathematics.</p>
-    <div class="features">
-      <div class="feature"><div class="feature-icon">👥</div><div class="feature-text">3000+<br>Students</div></div>
-      <div class="feature"><div class="feature-icon">🏆</div><div class="feature-text">High Quality<br>Tests</div></div>
-      <div class="feature"><div class="feature-icon">📈</div><div class="feature-text">Improve<br>Performance</div></div>
-      <div class="feature"><div class="feature-icon">🎯</div><div class="feature-text">Achieve<br>Your Goals</div></div>
+  <div class="announcement">A thoughtfully curated collection · Jewels & Home</div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#top">YAVE<small>JEWELS & HOME</small></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav id="menu">
+        <a href="#jewels">Jewels</a>
+        <a href="#home">Home</a>
+        <a href="#about">Our Story</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
-    <a href="#classes" class="start-btn">🚀 START PRACTICING NOW</a>
-  </div>
-  <div class="hero-right"></div>
-</section>
+  </header>
 
-<section class="classes" id="classes">
-  <p class="section-small">─── CHOOSE YOUR CLASS ───</p>
-  <h2 class="section-title">Select Your Class and Start Your Journey</h2>
-  <div class="class-grid">
-    <div class="class-card"><div class="class-icon">📖</div><h3>CLASS 9</h3><p>Practice Tests</p><a href="#" class="explore-btn">Explore →</a></div>
-    <div class="class-card"><div class="class-icon">✏️</div><h3>CLASS 10</h3><p>Practice Tests</p><a href="#" class="explore-btn">Explore →</a></div>
-    <div class="class-card"><div class="class-icon">🧮</div><h3>CLASS 11</h3><p>Practice Tests</p><a href="#" class="explore-btn">Explore →</a></div>
-    <div class="class-card"><div class="class-icon">🎓</div><h3>CLASS 12</h3><p>Practice Tests</p><a href="#" class="explore-btn">Explore →</a></div>
-  </div>
-</section>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-heading">
+        <h1>Collected with care</h1>
+        <p>Objects with stories · Pieces to treasure</p>
+      </div>
+      <div class="carousel" aria-label="Featured collection slideshow">
+        <div class="slides" id="slides">
+          <div class="slide"><img src="image1.jpg" alt="Featured antique jewelry image 1"><div class="slide-caption"><h2>Jewels with a past</h2><a href="#jewels">Explore the collection</a></div></div>
+          <div class="slide"><img src="image2.jpg" alt="Featured antique home image 2"><div class="slide-caption"><h2>Home, thoughtfully found</h2><a href="#home">Explore the collection</a></div></div>
+          <div class="slide"><img src="image1.jpg" alt="Featured collection image 3"><div class="slide-caption"><h2>Pieces to treasure</h2><a href="#jewels">Discover Yave</a></div></div>
+        </div>
+        <button class="carousel-btn prev" aria-label="Previous slide">‹</button>
+        <button class="carousel-btn next" aria-label="Next slide">›</button>
+      </div>
+      <div class="dots" id="dots" aria-label="Slideshow navigation"></div>
+    </section>
 
+
+    <section class="categories" aria-label="Shop collections">
+      <a class="category" id="jewels" href="#contact"><img src="image1.jpg" alt="Antique jewels"><div class="category-label"><h2>Antique Jewels</h2><span>View collection</span></div></a>
+      <a class="category" id="home" href="#contact"><img src="image2.jpg" alt="Antique furnishings"><div class="category-label"><h2>Antique Furnishings</h2><span>View collection</span></div></a>
+    </section>
+    <section class="about" id="about">
+      <h2>Welcome to Yave</h2>
+      <p>A curated world of beautiful finds — antique jewels and furnishings chosen for their character, craftsmanship, and timeless charm. Replace this paragraph with your own story whenever you're ready.</p>
+    </section>
+  </main>
+  <footer id="contact">
+    <h2>Stay in touch</h2>
+    <div class="contact-links">
+      <a href="https://instagram.com/YOUR_INSTAGRAM_ID" target="_blank" rel="noopener">Instagram · @YOUR_INSTAGRAM_ID</a>
+      <a href="https://wa.me/YOUR_WHATSAPP_NUMBER" target="_blank" rel="noopener">WhatsApp · Message us</a>
+      <a href="mailto:YOUR_EMAIL_ADDRESS">Email · YOUR_EMAIL_ADDRESS</a>
+    </div>
+    <div class="copyright">© <span id="year"></span> Yave. All rights reserved.</div>
+  </footer>
+  <script>
+    const slides = document.getElementById('slides');
+    const slideCount = slides.children.length;
+    const dotsWrap = document.getElementById('dots');
+    let current = 0;
+    let timer;
+    function showSlide(index) {
+      current = (index + slideCount) % slideCount;
+      slides.style.transform = `translateX(-${current * 100}%)`;
+      [...dotsWrap.children].forEach((dot, i) => dot.classList.toggle('active', i === current));
+    }
+    for (let i = 0; i < slideCount; i++) {
+      const dot = document.createElement('button');
+      dot.className = 'dot' + (i === 0 ? ' active' : '');
+      dot.setAttribute('aria-label', `Go to slide ${i + 1}`);
+      dot.addEventListener('click', () => { showSlide(i); restartAuto(); });
+      dotsWrap.appendChild(dot);
+    }
+    document.querySelector('.next').addEventListener('click', () => { showSlide(current + 1); restartAuto(); });
+    document.querySelector('.prev').addEventListener('click', () => { showSlide(current - 1); restartAuto(); });
+    function restartAuto() { clearInterval(timer); timer = setInterval(() => showSlide(current + 1), 5000); }
+    restartAuto();
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const menu = document.getElementById('menu');
+    const toggle = document.querySelector('.menu-toggle');
+    toggle.addEventListener('click', () => { menu.classList.toggle('open'); toggle.setAttribute('aria-expanded', menu.classList.contains('open')); });
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
+  </script>
 </body>
 </html>
